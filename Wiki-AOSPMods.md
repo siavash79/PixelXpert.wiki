@@ -1,0 +1,150 @@
+Here we will try to explain every bit of the settings in the AOSPMods xposed module.
+
+# 1. STATUSBAR
+## Double-tap to sleep
+After enabling, double tap on statusbar or lockscreen (depends on whether phone is unlocked or not) will turn off display
+## Fine-tune center area
+This slider defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
+## Status bar clock customization
+### Clock position
+Left - default clock position. Left-Above notifications - to enable dual statusbar mod at the left side of the statusbar, you need to enable this option; the notification icons will be populated at the bottom part of the clock. Center - moves clock to center of statusbar. Right - moves clock to the right of the statusbar
+### AM/PM Style
+Options to hide the AM/PM, make it visible as big as the clock font, or make it visible only 70% as big as the clock font.
+### Show seconds
+hide or show seconds in statusbar clock
+### Show day of the week with clock
+This option will show date after/before clock at 100%/70% of the font of the clock
+### Advanced
+The options in this window will override the Date options settings on 1.1.3.2.
+### Custom text before clock
+using the description viewed in device, arrange the date option to be shown before clock
+### Smaller Size (70%)
+decrease the size of custom text before clock
+### Custom text after clock
+using the description viewed in device, arrange the date option to be shown after clock
+### Smaller Size (70%)
+decrease the size of custom text after clock
+### Make it colorful
+Enables different colors for text before/after clock and also of the clock itself.
+## Battery bar settings
+### Enable Battery Bar
+Enables viewing battery level shown as a bar at the top part of the statusbar
+### Choose a battery style
+Choose between hiding or viewing the battery icon in statusbar as default, circle, dashed circle and filled circle types.
+### Enable dual tone battery meter (only for Default Battery Style)
+This option works only if you selected default style of battery in 1.1.5.1. Enabling this option will change battery icon view to dual-tone.
+### Battery icon size
+This slider changes the size of the battery icon in statusbar.
+### Show battery percentage (other than Default Battery Style)
+Shows battery percentage inside of the circle
+### Indicate fast charging
+Shows a lightning icon inside battery
+### Fast charging color (if Indicate fast charging option is enabled)
+Changes the color of the battery circle and lightning icon inside
+### Make it colorful
+Changes the color of the battery circle according to the Warning level range indicated at the bottom of the page
+### Shade colors between this range
+Doesn't change color of the circle battery drastically, but gradually, depending on the level of battery
+### Opacity
+Changes opacity of the battery circle
+### Warning level range
+Slider to adjust the start of critical and warning levels for battery circle to change colors if such options are enabled
+## Show Vibrate/Silent icons
+Shows extra icon for Vibrate mode in statusbar when phone is in vibrate mode
+## Show number of unread messages
+Shows a circle with number indicating amount of unread messages from said app in notifications
+## Statusbar height
+A slider to adjust statusbar height. 
+## Maximum number of notification icons (Leave blank for Default)
+Changes the amount of notification icons visible at left side of the statusbar.
+## Statusbar Padding
+Changes the padding at the left and right side of the statusbar
+## Combined Signal icons
+Combines WIFI and data icons to one icon that is currently active, i.e. shows WIFI when connected to both WIFI & Data, shows data when connected to only data
+## Show VoLTE icon when available
+Shows VoLTE icon if your operator allows it
+## Hide privacy indicators
+Hides indicators for mic/camera usage at the right-most region of the statusbar
+## LTE/4G Icon
+Changes the default behavior of showing LTE/4G icon on mobile signal part in statusbar (reboot UI required for applying)
+## Multi-row system icons
+Enables showing double lined statusbar (a.k.a. dual statusbar mod (DSB)) on right side of statusbar. For phones that dont have onscreen front camera, the height of the statusbar must be increased to accommodate the two lines of icons. For phones that have onscreen front camera (e.g. pixel 5/6/7), it is not required.
+## Icon placement method
+The way the icons are placed in the dual statusbar. Sort in a grid - will arrange spaces per icon that will be placed both on top and bottom of DSB. Fit maximum items - will arrange them as snuggly as possible to make space for more icons.
+## Network monitor
+Shows internet speed (download/upload) on the statusbar
+## Monitor Position
+Where the internet speed will be shown. Far left - at the left-most region (even before default clock position). Far left-Above notifications - If clock position is selected as "Left-Above notifications", then internet speed meter will also be shown at the top part of the notification icons in DSB mod. Mid-left - at the mid-left region (position can be adjustable with "Fine-tune center area" slider). Mid-right - at the mid-right region (position can be adjustable with "Fine-tune center area" slider).
+## Network monitor settings
+### Monitor style
+Choose to have download & upload speeds together separated, download & upload speed together, download speed only, upload speed only.
+### Download speed on top 
+Select to have download speed on top (disable - bottom)
+### Refresh interval
+Interval of internet speed meter refresh
+### Auto-hide threshold
+Hide the internet speed meter icon if internet traffic is less than given kBs (select 0 to never hide it)
+### Make it colorful
+Select different colors for download and upload speed numbers
+
+# 2. Quick Settings Panel
+## Apply Light QS Panel when using light theme
+This options changes quick settings background to same color that you have in light theme with monet, instead of dark gray background on stock pixel firmware.
+## Enable dual tone QS Panel (requires Light QS Panel mod above)
+This option adds a contrasting shadow (dark for light theme and light for dark theme) to the QQS screen, defining regions of notifications and quick settings.
+## QS Tile themes
+Apply a custom theme for the QS icons
+## Vibrate on QS tile tap
+This MOD enables vibrator when you tap QS toggle. It requires having "Touch Feedback" option enabled in "Vibration & Haptics" menu.
+## Brightness-leveled Flashlight tile
+This MOD changes flashlight tile in QS settings to an adjustable toggle that you can swipe through (horizontally) to adjust the level of flashlight (both in turned on and turned off stages of tile)
+## Apply flashlight level globally (requires Brightness-leveled Flashlight tile)
+This MOD applies flashlight level not only for QS toggle but also for other apps
+## Invert QS-Scan Tile color
+Because QS-Scan tile is not a toggle, but simply a shortcut, the toggle color is always shown as enabled. This option changes QS-Scan tile from "always turned on" to "always turned off".
+## Move tile icons to the top
+This option moves icons of QS to top part of QS icon by making possible to squeeze in more text of quick settings. This option makes it possible to increase columns of QS without having QS text scroll.
+## Number of QS rows
+This slider changes rows of QS in expanded quick settings
+## Number of QS columns
+This slider changes columns of QS in both expanded quick settings and quick quick settings.
+## Maximum tiles in Quick QS (max 2 rows)
+This slider changes maximum amount of tiles in quick quick settings.
+## Internet Tile
+This option divides stock Internet QS tile to WiFi and Mobile Data icons.
+## QS Tile label size
+This slider adjusts the text size of QS Tile label
+## QS Tile label summary size
+This slider adjusts the text size of QS Tile summary (below QS Tile label)
+## Modify build text number in QS panel
+Enable modification of build text number that is visible in the bottom right part of the QS Panel
+## Enter custom text (requires Modify build text number in QS panel)
+Input a custom text to be displayed instead. See provided instructions to get an idea of what you can have in there.
+## Hide brightness slider from Quick Settings
+This option removed the brightness slider from QS screen altogether (for users who would trust device in brightness choise
+## Show brightness slider on QQS panel (requires disabled "Hide brightness slider on QS panel")
+Enabling this options copies the brightness slider on QS panel to QQS as well
+## Move brightness slider to the bottom (requires disabled "Hide brightness slider on QS panel")
+This moves brightness slider to below QS icons AND above notifications
+## Use a thick track on the brightness slider (requires disabled "Hide brightness slider on QS panel")
+Makes the track of brightness slider as thick as slider itself, rather than a thin line.
+## Quick QS pull-down from statusbar
+This enables direct QS pulldown from statusbar (normally it shows QQS + notifications, and in second swipe it shows QS panel)
+## Quick pull-down width (requires "Quick QS pull-down from statusbar")
+Select the radius which will enable quick QS pull-down in statusbar (choose 100% to enable quick QS pull-down always)
+## Quick pull-down side  (requires "Quick QS pull-down from statusbar")
+From which side the radius is calculated
+## Enable network monitor
+Enables internet speed on QS panel (not compatible with phones that have front camera in the middle, like pixel 6/7)
+## Network Monitor settings  (requires "Enable network monitor")
+### Monitor style
+Choose to have download & upload speeds together separated, download & upload speed together, download speed only, upload speed only.
+### Download speed on top 
+Select to have download speed on top (disable - bottom)
+### Refresh interval
+Interval of internet speed meter refresh
+### Auto-hide threshold
+Hide the internet speed meter icon if internet traffic is less than given kBs (select 0 to never hide it)
+### Make it colorful
+Select different colors for download and upload speed numbers
+# 3. Theming (requires Full/Stable version rather than Xposed version of AOSP)
