@@ -67,7 +67,7 @@ Changes the color of the battery circle according to the Warning level range ind
 ### Shade colors between this range
 Doesn't change color of the circle battery drastically, but gradually, depending on the level of battery
 ### Opacity
-Changes opacity of the battery circle
+Changes opacity of the battery =circle
 ### Warning level range
 Slider to adjust the start of critical and warning levels for battery circle to change colors if such options are enabled
 ## Show Vibrate/Silent icons
@@ -82,6 +82,8 @@ Changes the amount of notification icons visible at left side of the statusbar.
 Changes the padding at the left and right side of the statusbar
 ## Combined Signal icons
 Combines WIFI and data icons to one icon that is currently active, i.e. shows WIFI when connected to both WIFI & Data, shows data when connected to only data
+## Hide mobile roaming indicators
+Hides roaming icon (R) from mobile data icon on statusbar when your are Roaming.
 ## Show VoLTE icon when available
 Shows VoLTE icon if your operator allows it
 ## Hide privacy indicators
