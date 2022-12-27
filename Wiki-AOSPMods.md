@@ -2,7 +2,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 
 # 1. STATUSBAR
 ## Double-tap to sleep
-After enabling, double tap on statusbar or lockscreen (depends on whether phone is unlocked or not) will turn off display
+After enabling, double tap on statusbar will turn off display
 ## Fine-tune center area (temporarily removed from Dec security patch build)
 Defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
 ## Status bar clock customization
@@ -191,11 +191,50 @@ Changes signal icons theme in statusbar
 Change theme of dark theme (will not survive reboot - for that, use Repainter app instead)
 
 # 4. Lockscreen
+## Double-tap to sleep
+Enables DT2S option on lockscreen
+## Enable double-tap for lockscreen torch
+Double tap (tap once then long press) on lockscreen to enable flashlight
+## Remove background circle from under-display fingerprint
+Removes background from UDFPS
+## Remove user avatar (multi-user mode)
+Removes the user avatar from lockscreen when multi-user mode is enabled
+## Keyguard wallpaper dim
+Dims the wallpaper brightness to a selected value on lockscreen
+## Show security input on device wake
+Instead of showing standard lockscreen with notifications and clock, directly goes to pin/password/pattern screen
+## Shuffle pin
+Shuffles pin numbers so that intruders cannot see your pin
+## Easy Unlock (Pin/Password)
+Unlocks device once correct pin/password is entered without requiring pressing the "->" button (first attempt will fail because it is reading the pin/password length to know when to unlock device)
+## Charging information on lockscreen
+Shows percentage, rapid/standard charging, when device will be fully charged, wattage/voltage/ampere of charging and battery temperature (°C).
+## Use imperial units
+Change battery temperature from Celsius to Fahrenheit
+## Configure carrier text
+### Custom carrier text
+Change the carrier text at the top of the screen to custom with explanation text.
+### Clock area custom text
+Change the text at clock area to a custom one with explanation text.
 
-
-
-
-
+# 5. Navigation Bar
+## Configure Back Gesture
+Adjust height of area that is responsive to slide to back gesture (for left and right separately)
+## Swipe to top of screen to kill foreground app
+When you swipe from bottom center (navbar region) to top center region of the screen, this is triggered
+## Swipe up action from left/right of Navbar
+Choose an action for swipe gesture and adjust area width that can trigger this gesture. To do it, swipe from bottom left/right navbar (from adjusted area width) to center region at selected height (adjusted in "Swipe up actions minimum trigger height") in straight vertical direction
+## Two finger swipe up action
+Choose an action for swipe gesture. To register, move two fingers from center bottom region (navbar) to center region at selected height (adjusted in "Swipe up actions minimum trigger height") in straight vertical direction
+## Swipe up actions minimum trigger height
+Adjust the minimum height to register the action with "Swipe up action from left/right of Navbar"
+## Navigation Bar Pill
+### Accent colored gesture pill
+Change the gesture pill color according to the accent theme
+### Width/Height compared to standard size
+Adjust width of gesture pill (0 to hide)
+## Reduce space on the keyboard
+Hide navbar region but keep it visible when on keyboard to show hide keyboard shortcut at navbar region
 
 
 
