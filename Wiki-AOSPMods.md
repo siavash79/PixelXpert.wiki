@@ -146,19 +146,19 @@ Enable modification of build text number that is visible in the bottom right par
 ## Enter custom text (requires Modify build text number in QS panel)
 Input a custom text to be displayed instead. See provided instructions to get an idea of what you can have in there.
 ## Hide brightness slider from Quick Settings
-Removes the brightness slider from QS screen altogether (for users who would trust device in brightness choise
-## Show brightness slider on QQS panel (requires disabled "Hide brightness slider on QS panel")
-Copies the brightness slider on QS panel to QQS as well
-## Move brightness slider to the bottom (requires disabled "Hide brightness slider on QS panel")
+Hides the brightness slider from QS screen (and QQS) altogether
+## Show brightness slider on QQS panel
+Copies the brightness slider of QS panel to QQS as well
+## Move brightness slider to the bottom
 Moves brightness slider to below QS icons AND above notifications
-## Use a thick track on the brightness slider (requires disabled "Hide brightness slider on QS panel")
+## Use a thick track on the brightness slider
 Makes the track of brightness slider as thick as slider itself, rather than a thin line.
 ## Quick QS pull-down from statusbar
 Enables direct QS pulldown from statusbar (normally it shows QQS + notifications, and in second swipe it shows QS panel)
 ## Quick pull-down width (requires "Quick QS pull-down from statusbar")
 Select the radius which will enable quick QS pull-down in statusbar (choose 100% to enable quick QS pull-down always)
 ## Quick pull-down side  (requires "Quick QS pull-down from statusbar")
-From which side the radius is calculated
+From ewhich side the radius is calculated
 ## Enable network monitor
 Enables internet speed on QS panel (not compatible with phones that have front camera in the middle, like pixel 6/7)
 ## Network Monitor settings  (requires "Enable network monitor")
@@ -172,8 +172,26 @@ Interval of internet speed meter refresh
 Hide the internet speed meter icon if internet traffic is less than given kBs (select 0 to never hide it)
 ### Make it colorful
 Select different colors for download and upload speed numbers
-# 3. Theming (requires Full/Stable version rather than Xposed version of AOSP)
- 
+# 3. Theming (requires Full version rather than Xposed version of AOSP)
+## Enable light-dark themes on power menu
+Changes background of power menu according to device theme (removes red background from Emergency button)
+## Enable using custom fonts
+AOSPMods can change fonts of headers in UI (only system apps and only headers) with this option
+### Force Google Sans font system-wide (Requires "Enable using custom fonts")
+Changes header fonts to Google Sans
+### Headline/Body font (Requires "Enable using custom fonts" and disabled "Force Google Sans font system-wide")
+Change headers font according to your selection
+## Icon Style
+Change overall signal and settings icon style in UI (including statusbar, settings and QS/QQS)
+## Icon Shape
+Change icon shape for pixel launcher and recents
+## Signal Icons Theme (overrides "Icon Style)
+Changes signal icons theme in statusbar
+## Dark theme Styles
+Change theme of dark theme (will not survive reboot - for that, use Repainter app instead)
+
+# 4. Lockscreen
+
 
 
 
