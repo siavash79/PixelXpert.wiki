@@ -4,18 +4,18 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 ## Double-tap to sleep
 After enabling, double tap on statusbar or lockscreen (depends on whether phone is unlocked or not) will turn off display
 ## Fine-tune center area (temporarily removed from Dec security patch build)
-This slider defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
+Defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
 ## Status bar clock customization
 ### Clock position
-Left - default clock position. Left-Above notifications - to enable dual statusbar mod at the left side of the statusbar, you need to enable this option; the notification icons will be populated at the bottom part of the clock. Center - moves clock to center of statusbar. Right - moves clock to the right of the statusbar
+Left - default clock position. Left-Above notifications - enables dual statusbar mod at the left side of the statusbar. Center - moves clock to center of statusbar. Right - moves clock to the right of the statusbar
 ### AM/PM Style
 Options to hide the AM/PM, make it visible as big as the clock font, or make it visible only 70% as big as the clock font.
 ### Show seconds
 hide or show seconds in statusbar clock
 ### Show day of the week with clock
-This option will show date after/before clock at 100%/70% of the font of the clock
+Shows date after/before clock at 100%/70% of the font of the clock
 ### Advanced
-The options in this window will override the Date options settings on 1.1.3.2.
+Overrides changes in Show day of the week option
 ### Custom text before clock
 using the description viewed in device, arrange the date option to be shown before clock
 ### Smaller Size (70%)
@@ -53,9 +53,9 @@ Shows shade of colors on battery bar
 ### Choose a battery style
 Choose between hiding or viewing the battery icon in statusbar as default, circle, dashed circle and filled circle types.
 ### Enable dual tone battery meter (only for Default Battery Style)
-This option works only if you selected default style of battery in 1.1.5.1. Enabling this option will change battery icon view to dual-tone.
+Changes battery icon view to dual-tone.
 ### Battery icon size
-This slider changes the size of the battery icon in statusbar.
+Changes the size of the battery icon in statusbar.
 ### Show battery percentage (other than Default Battery Style)
 Shows battery percentage inside of the circle
 ### Indicate fast charging
@@ -80,7 +80,7 @@ A slider to adjust statusbar height.
 Changes the amount of notification icons visible at left side of the statusbar.
 ## Statusbar Padding
 Changes the padding at the left and right side of the statusbar
-## Combined Signal icons
+## Combined Signal icons (temporarily removed from Dec sec patch)
 Combines WIFI and data icons to one icon that is currently active, i.e. shows WIFI when connected to both WIFI & Data, shows data when connected to only data
 ## Hide mobile roaming indicators
 Hides roaming icon (R) from mobile data icon on statusbar when your are Roaming.
@@ -92,9 +92,9 @@ Hides indicators for mic/camera usage at the right-most region of the statusbar
 Changes the default behavior of showing LTE/4G icon on mobile signal part in statusbar (reboot UI required for applying)
 ## Multi-row system icons
 Enables showing double lined statusbar (a.k.a. dual statusbar mod (DSB)) on right side of statusbar. For phones that dont have onscreen front camera, the height of the statusbar must be increased to accommodate the two lines of icons. For phones that have onscreen front camera (e.g. pixel 5/6/7), it is not required.
-## Icon placement method
+## Icon placement method (requires Multi-row system icons)
 The way the icons are placed in the dual statusbar. Sort in a grid - will arrange spaces per icon that will be placed both on top and bottom of DSB. Fit maximum items - will arrange them as snuggly as possible to make space for more icons.
-## Network monitor
+## Enable Network monitor
 Shows internet speed (download/upload) on the statusbar
 ## Monitor Position
 Where the internet speed will be shown. Far left - at the left-most region (even before default clock position). Far left-Above notifications - If clock position is selected as "Left-Above notifications", then internet speed meter will also be shown at the top part of the notification icons in DSB mod. Mid-left - at the mid-left region (position can be adjustable with "Fine-tune center area" slider). Mid-right - at the mid-right region (position can be adjustable with "Fine-tune center area" slider).
@@ -103,6 +103,8 @@ Where the internet speed will be shown. Far left - at the left-most region (even
 Choose to have download & upload speeds together separated, download & upload speed together, download speed only, upload speed only.
 ### Download speed on top 
 Select to have download speed on top (disable - bottom)
+### Show traffic direction icons
+Shows up/down icons depending on download/upload
 ### Refresh interval
 Interval of internet speed meter refresh
 ### Auto-hide threshold
@@ -112,47 +114,47 @@ Select different colors for download and upload speed numbers
 
 # 2. Quick Settings Panel
 ## Apply Light QS Panel when using light theme
-This options changes quick settings background to same color that you have in light theme with monet, instead of dark gray background on stock pixel firmware.
-## Enable dual tone QS Panel (requires Light QS Panel mod above)
-This option adds a contrasting shadow (dark for light theme and light for dark theme) to the QQS screen, defining regions of notifications and quick settings.
+Changes quick settings background to same color that you have in light theme with monet, instead of dark gray background on stock pixel firmware.
+## Enable dual tone QS Panel (requires Light QS Panel)
+Adds a contrasting shadow (dark for light theme and light for dark theme) to the QQS screen, defining regions of notifications and quick settings.
 ## QS Tile themes
 Apply a custom theme for the QS icons
 ## Vibrate on QS tile tap
-This MOD enables vibrator when you tap QS toggle. It requires having "Touch Feedback" option enabled in "Vibration & Haptics" menu.
+Enables vibrator when you tap QS toggle. It requires having "Touch Feedback" option enabled in "Vibration & Haptics" menu.
 ## Brightness-leveled Flashlight tile
-This MOD changes flashlight tile in QS settings to an adjustable toggle that you can swipe through (horizontally) to adjust the level of flashlight (both in turned on and turned off stages of tile)
+Changes flashlight tile in QS settings to an adjustable toggle that you can swipe through (horizontally) to adjust the level of flashlight (both in turned on and turned off stages of tile)
 ## Apply flashlight level globally (requires Brightness-leveled Flashlight tile)
-This MOD applies flashlight level not only for QS toggle but also for other apps
-## Invert QS-Scan Tile color
-Because QS-Scan tile is not a toggle, but simply a shortcut, the toggle color is always shown as enabled. This option changes QS-Scan tile from "always turned on" to "always turned off".
+Applies flashlight level not only for QS toggle but also for other apps
+## Invert QR-Scan Tile color
+Changes QR-Scan tile from enabled tile to disabled tile.
 ## Move tile icons to the top
-This option moves icons of QS to top part of QS icon by making possible to squeeze in more text of quick settings. This option makes it possible to increase columns of QS without having QS text scroll.
+Moves icons of QS to top part of QS icon by making possible to squeeze in more text of quick settings.
 ## Number of QS rows
-This slider changes rows of QS in expanded quick settings
+Changes rows of QS in expanded quick settings
 ## Number of QS columns
-This slider changes columns of QS in both expanded quick settings and quick quick settings.
+Changes  columns of QS in both expanded quick settings and quick quick settings.
 ## Maximum tiles in Quick QS (max 2 rows)
-This slider changes maximum amount of tiles in quick quick settings.
+Changes  maximum amount of tiles in quick quick settings.
 ## Internet Tile
-This option divides stock Internet QS tile to WiFi and Mobile Data icons.
+Divides stock Internet QS tile to WiFi and Mobile Data icons.
 ## QS Tile label size
-This slider adjusts the text size of QS Tile label
+Changes the text size of QS Tile label
 ## QS Tile label summary size
-This slider adjusts the text size of QS Tile summary (below QS Tile label)
+Changes the text size of QS Tile summary (below QS Tile label)
 ## Modify build text number in QS panel
 Enable modification of build text number that is visible in the bottom right part of the QS Panel
 ## Enter custom text (requires Modify build text number in QS panel)
 Input a custom text to be displayed instead. See provided instructions to get an idea of what you can have in there.
 ## Hide brightness slider from Quick Settings
-This option removed the brightness slider from QS screen altogether (for users who would trust device in brightness choise
+Removes the brightness slider from QS screen altogether (for users who would trust device in brightness choise
 ## Show brightness slider on QQS panel (requires disabled "Hide brightness slider on QS panel")
-Enabling this options copies the brightness slider on QS panel to QQS as well
+Copies the brightness slider on QS panel to QQS as well
 ## Move brightness slider to the bottom (requires disabled "Hide brightness slider on QS panel")
-This moves brightness slider to below QS icons AND above notifications
+Moves brightness slider to below QS icons AND above notifications
 ## Use a thick track on the brightness slider (requires disabled "Hide brightness slider on QS panel")
 Makes the track of brightness slider as thick as slider itself, rather than a thin line.
 ## Quick QS pull-down from statusbar
-This enables direct QS pulldown from statusbar (normally it shows QQS + notifications, and in second swipe it shows QS panel)
+Enables direct QS pulldown from statusbar (normally it shows QQS + notifications, and in second swipe it shows QS panel)
 ## Quick pull-down width (requires "Quick QS pull-down from statusbar")
 Select the radius which will enable quick QS pull-down in statusbar (choose 100% to enable quick QS pull-down always)
 ## Quick pull-down side  (requires "Quick QS pull-down from statusbar")
