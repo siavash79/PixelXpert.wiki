@@ -280,6 +280,8 @@ Enables a SystemUI Tuner option in settings/system menu for miscellaneous tweaks
 ### Disable elastic overscroll effect
 Remove the elastic overscroll effect from apps. To enable it for an app, enable this option, then add the app in the LSPosed/Modules menu, under AOSP Mods option (by default only system framework, phone services, pixel launcher and systemUI is enabled there).
 ## While screen is off
+### Maximum number of notification icons
+Adjust number of notification icons visible on AOD
 ### Allow fingerprint sensor when the screen is off
 ONLY usable in capacitive FPS (pixel 1/XL,2/XL,3/XL,3a/XL,4/XL,4a,4a5G,5,5a), but not in under display FPS (pixel 6/XL,6a,7/XL)
 ### Long press Power button for torch
