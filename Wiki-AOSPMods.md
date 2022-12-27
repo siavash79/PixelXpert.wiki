@@ -254,4 +254,48 @@ Adjust taskbar height according to default height
 ### Taskbar corner curve (Required "Force Enabled" taskbar)
 Adjust upper corner curve of taskbar (over the taskbar)
 
-
+6. Miscellaneous
+## General Options
+### Custom themed icons
+If you use a custom themed icon outside AOSPMods, enable this option
+### Disable screenshot sound (as described)
+### Smart actions on clipboard overlay
+Adds extra actions on clipboard overlay
+### VolDown+Power unrestricted screenshot
+Allow screenshot of secure apps (e.g. incognito window, banking apps and etc) with VolDown+Power combo
+### Force-unlock all screen rotations
+Caution! This is only if you have to use a screen orientation that you normally cant
+### Ignore the camera cutout
+Push screen over on-screen camera cutout to remove the margin
+### Add an accessible clear-all button to recents page
+Adds an (X) button to the right side of recents page that clears all apps from recents
+### Display brightness limits
+Adjust limits of display brightness so that it never goes above a limit or never goes below a limit
+### Display resolution
+Adjust display resolution
+### Volume steps
+Increase steps of volume from 12 up to 50 for better adjustment
+### SystemUI Tuner
+Enables a SystemUI Tuner option in settings/system menu for miscellaneous tweaks
+### Disable elastic overscroll effect
+Remove the elastic overscroll effect from apps. To enable it for an app, enable this option, then add the app in the LSPosed/Modules menu, under AOSP Mods option (by default only system framework, phone services, pixel launcher and systemUI is enabled there).
+## While screen is off
+### Allow fingerprint sensor when the screen is off
+ONLY usable in capacitive FPS (pixel 1/XL,2/XL,3/XL,3a/XL,4/XL,4a,4a5G,5,5a), but not in under display FPS (pixel 6/XL,6a,7/XL)
+### Long press Power button for torch
+Enable/Disable flashlight with long press power button
+### Long press volume button to skip music (as described)
+### Double tap to wake phone
+It doesn't add DT2W ability to devices that do not have it. This only changes Single T2W to Double T2W when "Tap to check phone" is enabled in settings/display/lockscreen
+## Notification Options
+### Add expand/collapse all buttons
+Adds buttons on bottom of notification shade that expands or collapses all the notification items
+### Heads-up notification duration
+Adjust duration of heads up notifications
+## Phone calls
+### Vibrate on outgoing/call disconnect
+Vibrate phone when your call is answered or the call is disconnected
+## Monitoring options
+### Network Statistic Settings
+### Collect network statistics
+Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods
