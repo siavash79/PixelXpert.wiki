@@ -3,7 +3,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 # 1. STATUSBAR
 ## Double-tap to sleep
 After enabling, double tap on statusbar or lockscreen (depends on whether phone is unlocked or not) will turn off display
-## Fine-tune center area
+## Fine-tune center area (temporarily removed from Dec security patch build)
 This slider defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
 ## Status bar clock customization
 ### Clock position
@@ -29,6 +29,17 @@ Enables different colors for text before/after clock and also of the clock itsel
 ## Battery bar settings
 ### Enable Battery Bar
 Enables viewing battery level shown as a bar at the top part of the statusbar
+Only during charging -> Shows battery bar only while charging device
+At bottom of statusbar -> Shows battery bar at the bottom of statusbar, instead of its default position - on top of statusbar
+Make it colorful -> Shows colorful battery bar
+Bar opacity -> Changes battery bar opacity
+Bar thickness -> Adjusts thickness of battery bar
+Center Aligned -> Advances battery bar from center instead of its default configuration - from left of statusbar
+Indicate charging -> Changes battery bar color to green when charging
+Indicate fast charging -> Changes battery bar color to purple when charging
+Warning level range -> Adjusts warning level range of battery bar color to view warning and critical charge percentages
+Shade colors between this range -> Shows shade of colors on battery bar
+## Battery Icon Settings
 ### Choose a battery style
 Choose between hiding or viewing the battery icon in statusbar as default, circle, dashed circle and filled circle types.
 ### Enable dual tone battery meter (only for Default Battery Style)
