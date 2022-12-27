@@ -254,7 +254,7 @@ Adjust taskbar height according to default height
 ### Taskbar corner curve (Required "Force Enabled" taskbar)
 Adjust upper corner curve of taskbar (over the taskbar)
 
-6. Miscellaneous
+# 6. Miscellaneous
 ## General Options
 ### Custom themed icons
 If you use a custom themed icon outside AOSPMods, enable this option
@@ -286,7 +286,7 @@ ONLY usable in capacitive FPS (pixel 1/XL,2/XL,3/XL,3a/XL,4/XL,4a,4a5G,5,5a), bu
 Enable/Disable flashlight with long press power button
 ### Long press volume button to skip music (as described)
 ### Double tap to wake phone
-It doesn't add DT2W ability to devices that do not have it. This only changes Single T2W to Double T2W when "Tap to check phone" is enabled in settings/display/lockscreen
+It doesn't add DT2W ability to devices that do not have it. This only changes Single T2W to Double T2W when "Tap to check phone" is enabled in settings/display/lockscreen# 
 ## Notification Options
 ### Add expand/collapse all buttons
 Adds buttons on bottom of notification shade that expands or collapses all the notification items
