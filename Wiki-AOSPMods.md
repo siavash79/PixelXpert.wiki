@@ -28,17 +28,27 @@ decrease the size of custom text after clock
 Enables different colors for text before/after clock and also of the clock itself.
 ## Battery bar settings
 ### Enable Battery Bar
-### Enables viewing battery level shown as a bar at the top part of the statusbar
-### Only during charging -> Shows battery bar only while charging device
-### At bottom of statusbar -> Shows battery bar at the bottom of statusbar, instead of its default position - on top of statusbar
-### Make it colorful -> Shows colorful battery bar
-### Bar opacity -> Changes battery bar opacity
-### Bar thickness -> Adjusts thickness of battery bar
-### Center Aligned -> Advances battery bar from center instead of its default configuration - from left of statusbar
-### Indicate charging -> Changes battery bar color to green when charging
-### Indicate fast charging -> Changes battery bar color to purple when charging
-### Warning level range -> Adjusts warning level range of battery bar color to view warning and critical charge percentages
-### Shade colors between this range -> Shows shade of colors on battery bar
+Enables viewing battery level shown as a bar at the top part of the statusbar
+### Only during charging
+Shows battery bar only while charging device
+### At bottom of statusbar
+Shows battery bar at the bottom of statusbar, instead of its default position - on top of statusbar
+### Make it colorful
+Shows colorful battery bar
+### Bar opacity
+Changes battery bar opacity
+### Bar thickness
+Adjusts thickness of battery bar
+### Center Aligned
+Advances battery bar from center instead of its default configuration - from left of statusbar
+### Indicate charging
+Changes battery bar color to green when charging
+### Indicate fast charging
+Changes battery bar color to purple when charging
+### Warning level range
+Adjusts warning level range of battery bar color to view warning and critical charge percentages
+### Shade colors between this range
+Shows shade of colors on battery bar
 ## Battery Icon Settings
 ### Choose a battery style
 Choose between hiding or viewing the battery icon in statusbar as default, circle, dashed circle and filled circle types.
