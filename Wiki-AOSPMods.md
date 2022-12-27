@@ -218,26 +218,40 @@ Change the carrier text at the top of the screen to custom with explanation text
 Change the text at clock area to a custom one with explanation text.
 
 # 5. Navigation Bar
-## Configure Back Gesture
+## Gesture Navigation
+### Configure Back Gesture
 Adjust height of area that is responsive to slide to back gesture (for left and right separately)
-## Swipe to top of screen to kill foreground app
+### Swipe to top of screen to kill foreground app
 When you swipe from bottom center (navbar region) to top center region of the screen, this is triggered
-## Swipe up action from left/right of Navbar
+### Swipe up action from left/right of Navbar
 Choose an action for swipe gesture and adjust area width that can trigger this gesture. To do it, swipe from bottom left/right navbar (from adjusted area width) to center region at selected height (adjusted in "Swipe up actions minimum trigger height") in straight vertical direction
-## Two finger swipe up action
+### Two finger swipe up action
 Choose an action for swipe gesture. To register, move two fingers from center bottom region (navbar) to center region at selected height (adjusted in "Swipe up actions minimum trigger height") in straight vertical direction
-## Swipe up actions minimum trigger height
+### Swipe up actions minimum trigger height
 Adjust the minimum height to register the action with "Swipe up action from left/right of Navbar"
-## Navigation Bar Pill
+### Navigation Bar Pill:
 ### Accent colored gesture pill
 Change the gesture pill color according to the accent theme
 ### Width/Height compared to standard size
 Adjust width of gesture pill (0 to hide)
-## Reduce space on the keyboard
+### Reduce space on the keyboard
 Hide navbar region but keep it visible when on keyboard to show hide keyboard shortcut at navbar region
-
-
-
-
+## 3-button navigation (deprecated, will not be updated)
+### Modify the buttons order
+Change the order of back/home/menu according to your wish
+## Hide navigation bar (requires Full version rather than Xposed version of AOSP)
+Hides navigation bar totally
+## Android Taskbar
+* Default - not visible on phones (<600dpi), but visible on tablets (>600dpi)
+* Force Enabled - enable it if you are using phone
+* Force Disabled - disable it if you are using tablet
+### Hide all apps icon (Required "Force Enabled" taskbar)
+Hides button that views all apps in a separate window
+### Convert Taskbar to Recents bar (Required "Force Enabled" taskbar)
+Instead of viewing standard icons, view recent apps icon on taskbar
+### Taskbar Height (Required "Force Enabled" taskbar)
+Adjust taskbar height according to default height
+### Taskbar corner curve (Required "Force Enabled" taskbar)
+Adjust upper corner curve of taskbar (over the taskbar)
 
 
