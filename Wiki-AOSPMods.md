@@ -301,3 +301,8 @@ Vibrate phone when your call is answered or the call is disconnected
 ### Network Statistic Settings
 ### Collect network statistics
 Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods
+# 7. AOSPMods Settings
+## Language
+Change language of AOSPMods
+## Enable flashlight model
+If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. AOSPMods also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop. 
