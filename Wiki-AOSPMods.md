@@ -306,3 +306,27 @@ Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods
 Change language of AOSPMods
 ## Enable flashlight model
 If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. AOSPMods also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop. 
+# 8. 3-Button Menu
+## App Updates
+Here you can both update the app version and switch between full/xposed and stable/canary versions.
+### Full vs Xposed
+The module is available in two package types: Full package, and Xposed-only package.
+
+If you don't use fonts and themes/icons, you can use Xposed pack, which is much lighter than the full version.
+
+Xposed package can also be useful for those who have compatibility issues with the overlays.
+### Stable vs Canary
+#### Stable release:
+Manual Install/Update: through repository's Github release page (link below) AND through in-app updater
+Automated updates: through magisk manager, or through in-app updater
+#### Canary release:
+Manual Install/Update: only through repository's Actions page
+Automated install/updates: only through in-app updater - updates will NOT appear in release section, and will NOT count against the module's download count
+## Import/Export
+Here you can export your current settings for future use in another ROM, or share to developers for troubleshooting. Importing settings can also be done in this same menu. In case you run to some issues, you can also reset the app to start from scratch.
+## Reset Network Statistics
+In some cases, network statistics may give negative results (yet not found why). With this menu you can reset the network statistics.
+## Reboot
+Reboots device
+# Restart systemUI
+Restarts SystemUI.
