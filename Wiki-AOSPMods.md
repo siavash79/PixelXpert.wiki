@@ -328,5 +328,5 @@ Here you can export your current settings for future use in another ROM, or shar
 In some cases, network statistics may give negative results (yet not found why). With this menu you can reset the network statistics.
 ## Reboot
 Reboots device
-# Restart systemUI
+## Restart systemUI
 Restarts SystemUI.
