@@ -3,7 +3,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 # 1. STATUSBAR
 ## Double-tap to sleep
 After enabling, double tap on statusbar will turn off display
-## Fine-tune center area (temporarily removed from Dec security patch build)
+## Fine-tune center area (_DISCONTINUED_)
 Defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
 ## Status bar clock customization
 ### Clock position
@@ -44,7 +44,7 @@ Advances battery bar from center instead of its default configuration - from lef
 ### Indicate charging
 Changes battery bar color to green when charging
 ### Indicate fast charging
-Changes battery bar color to purple when charging
+Changes battery bar color to purple when fast charging
 ### Warning level range
 Adjusts warning level range of battery bar color to view warning and critical charge percentages
 ### Shade colors between this range
@@ -56,10 +56,10 @@ Choose between hiding or viewing the battery icon in statusbar as default, circl
 Changes battery icon view to dual-tone.
 ### Battery icon size
 Changes the size of the battery icon in statusbar.
-### Show battery percentage (other than Default Battery Style)
+### Show battery percentage (only for Circle and Dashed circle options)
 Shows battery percentage inside of the circle
 ### Indicate fast charging
-Shows a lightning icon inside battery
+Shows different color for fast charging (vs normal or usb/slow charging)
 ### Fast charging color (if Indicate fast charging option is enabled)
 Changes the color of the battery circle and lightning icon inside
 ### Make it colorful
@@ -67,10 +67,10 @@ Changes the color of the battery circle according to the Warning level range ind
 ### Shade colors between this range
 Doesn't change color of the circle battery drastically, but gradually, depending on the level of battery
 ### Opacity
-Changes opacity of the battery =circle
+Changes opacity of the battery circle
 ### Warning level range
 Slider to adjust the start of critical and warning levels for battery circle to change colors if such options are enabled
-## Show Vibrate/Silent icons
+## Show Vibrate/Silent icons (_DISCONTINUED_)
 Shows extra icon for Vibrate mode in statusbar when phone is in vibrate mode
 ## Show number of unread messages
 Shows a circle with number indicating amount of unread messages from said app in notifications
