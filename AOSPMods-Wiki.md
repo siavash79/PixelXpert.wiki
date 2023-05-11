@@ -123,12 +123,14 @@ Adds a contrasting shadow (dark for light theme and light for dark theme) to the
 Apply a custom theme for the QS icons
 ## Vibrate on QS tile tap
 Enables vibrator when you tap QS toggle. It requires having "Touch Feedback" option enabled in "Vibration & Haptics" menu.
+## Volume tile unmute value
+The selected volume value will be applied automatically when you tap on Volume tile in QS settings.
 ## Brightness-leveled Flashlight tile
 Changes flashlight tile in QS settings to an adjustable toggle that you can swipe through (horizontally) to adjust the level of flashlight (both in turned on and turned off stages of tile)
 ## Apply flashlight level globally (requires Brightness-leveled Flashlight tile)
 Applies flashlight level not only for QS toggle but also for other apps
 ## Invert QR-Scan Tile color
-Changes QR-Scan tile from enabled tile to disabled tile.
+Changes QR-Scan tile from enabled tile to disabled tile (is not required after February sec patch update firmware, as Google fixed the QS tile icon)
 ## Move tile icons to the top
 Moves icons of QS to top part of QS icon by making possible to squeeze in more text of quick settings.
 ## Number of QS rows
