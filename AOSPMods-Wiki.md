@@ -7,7 +7,7 @@ After enabling, double tap on statusbar will turn off display
 Defines the center of the screen on statusbar. If you move it to + side, the left side of the statusbar will have more space (e.g. to accommodate all the notification icons). If you move it to - side, the right side of statusbar will be allocated more space (e.g. to accommodate more signal icons)
 ## Status bar clock customization
 ### Clock position
-Left - default clock position. Left-Above notifications - enables dual statusbar mod at the left side of the statusbar. Center - moves clock to center of statusbar. Right - moves clock to the right of the statusbar
+Left - default clock position. Center - moves clock to center of statusbar. Right - moves clock to the right of the statusbar
 ### AM/PM Style
 Options to hide the AM/PM, make it visible as big as the clock font, or make it visible only 70% as big as the clock font.
 ### Show seconds
@@ -91,9 +91,11 @@ Hides indicators for mic/camera usage at the right-most region of the statusbar
 ## LTE/4G Icon
 Changes the default behavior of showing LTE/4G icon on mobile signal part in statusbar (reboot UI required for applying)
 ## Multi-row system icons
-Enables showing double lined statusbar (a.k.a. dual statusbar mod (DSB)) on right side of statusbar. For phones that dont have onscreen front camera, the height of the statusbar must be increased to accommodate the two lines of icons. For phones that have onscreen front camera (e.g. pixel 5/6/7), it is not required.
+Enables showing double lined statusbar (a.k.a. dual statusbar mod (DSB)) on right side of statusbar for system icons. For phones that dont have onscreen front camera, the height of the statusbar must be increased to accommodate the two lines of icons. For phones that have onscreen front camera (e.g. pixel 5/6/7), it is not required.
 ## Icon placement method (requires Multi-row system icons)
 The way the icons are placed in the dual statusbar. Sort in a grid - will arrange spaces per icon that will be placed both on top and bottom of DSB. Fit maximum items - will arrange them as snuggly as possible to make space for more icons.
+## Multi-row notification icons
+Enables showing double lined statusbar (a.k.a. dual statusbar mod (DSB)) on left side of statusbar for notification icons and clock. For phones that dont have onscreen front camera, the height of the statusbar must be increased to accommodate the two lines of icons. For phones that have onscreen front camera (e.g. pixel 5/6/7), it is not required. When enabled, clock text will move to top line and notification icons will move to bottom line.
 ## Enable Network monitor
 Shows internet speed (download/upload) on the statusbar
 ## Monitor Position
