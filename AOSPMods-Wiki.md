@@ -216,10 +216,20 @@ Unlocks device once correct pin/password is entered without requiring pressing t
 Shows percentage, rapid/standard charging, when device will be fully charged, wattage/voltage/ampere of charging and battery temperature (°C).
 ## Use imperial units
 Change battery temperature from Celsius to Fahrenheit
+## Remove circle around icons (requires selection of left or right shortcut actions)
+Remove circle around icons at bottom part of lockscreen
+## Left shortcut
+Choose an action for left bottom shortcut on lockscreen
+## Left shortcut (Long press)
+Choose an action for long press of left bottom shortcut on lockscreen
+## Right shortcut
+Choose an action for right bottom shortcut on lockscreen
+## Right shortcut (Long press)
+Choose an action for long press of right bottom shortcut on lockscreen
 ## Configure carrier text
-### Custom carrier text
+### Custom carrier text (Requires "Configure carrier text")
 Change the carrier text at the top of the screen to custom with explanation text.
-### Clock area custom text
+## Clock area custom text
 Change the text at clock area to a custom one with explanation text.
 
 # 5. Navigation Bar
@@ -250,7 +260,7 @@ Hides navigation bar totally
 * Default - not visible on phones (<600dpi), but visible on tablets (>600dpi)
 * Force Enabled - enable it if you are using phone
 * Force Disabled - disable it if you are using tablet
-### Hide all apps icon (Required "Force Enabled" taskbar)
+### Hide all apps icon (Requires "Force Enabled" taskbar)
 Hides button that views all apps in a separate window
 ### Convert Taskbar to Recents bar (Required "Force Enabled" taskbar)
 Instead of viewing standard icons, view recent apps icon on taskbar
@@ -260,58 +270,65 @@ Adjust taskbar height according to default height
 Adjust upper corner curve of taskbar (over the taskbar)
 
 # 6. Miscellaneous
-## General Options
-### Custom themed icons
+## Custom themed icons
 If you use a custom themed icon outside AOSPMods, enable this option
-### Disable screenshot sound (as described)
-### Smart actions on clipboard overlay
+## Disable screenshot sound
+Disables sound when taking screenshots
+## Smart actions on clipboard overlay
 Adds extra actions on clipboard overlay
-### VolDown+Power unrestricted screenshot
-Allow screenshot of secure apps (e.g. incognito window, banking apps and etc) with VolDown+Power combo
-### Force-unlock all screen rotations
+## VolDown+Power unrestricted screenshot
+Allow screenshot of secure apps (e.g. incognito window, banking apps and etc) with VolDown+Power combo. Does not work on apps that have DRM protection, like Netflix
+## Force-unlock all screen rotations
 Caution! This is only if you have to use a screen orientation that you normally cant
-### Ignore the camera cutout
+## Ignore the camera cutout
 Push screen over on-screen camera cutout to remove the margin
-### Add an accessible clear-all button to recents page
+## Add an accessible clear-all button to recents page
 Adds an (X) button to the right side of recents page that clears all apps from recents
-### Display brightness limits
+## Display brightness limits
 Adjust limits of display brightness so that it never goes above a limit or never goes below a limit
-### Display resolution
-Adjust display resolution
-### Volume steps
+## Display resolution
+Adjusts display resolution. Works differently than adjusting DPI (or smallest width) from Developer Options
+## Volume steps
 Increase steps of volume from 12 up to 50 for better adjustment
-### SystemUI Tuner
+## SystemUI Tuner
 Enables a SystemUI Tuner option in settings/system menu for miscellaneous tweaks
-### Disable elastic overscroll effect
+## Disable elastic overscroll effect
 Remove the elastic overscroll effect from apps. To enable it for an app, enable this option, then add the app in the LSPosed/Modules menu, under AOSP Mods option (by default only system framework, phone services, pixel launcher and systemUI is enabled there).
-## While screen is off
-### Maximum number of notification icons
+## Maximum number of notification icons
 Adjust number of notification icons visible on AOD
-### Allow fingerprint sensor when the screen is off
-ONLY usable in capacitive FPS (pixel 1/XL,2/XL,3/XL,3a/XL,4/XL,4a,4a5G,5,5a), but not in under display FPS (pixel 6/XL,6a,7/XL)
-### Long press Power button for torch
+## Allow fingerprint sensor when the screen is off
+ONLY usable in capacitive FPS (pixel 1/XL,2/XL,3/XL,3a/XL,4/XL,4a,4a5G,5,5a), but not in under display FPS (pixel 6/XL,6a,7/XL) devices
+## Long press Power button for torch
 Enable/Disable flashlight with long press power button
-### Long press volume button to skip music (as described)
-### Double tap to wake phone
-It doesn't add DT2W ability to devices that do not have it. This only changes Single T2W to Double T2W when "Tap to check phone" is enabled in settings/display/lockscreen# 
-## Notification Options
-### Add expand/collapse all buttons
+## Long press volume button to skip music
+Long press volume buttons to skip media (only with display turned off)
+## Double tap to wake phone
+It doesn't add DT2W ability to devices that do not have it. This only changes Single T2W to Double T2W when "Tap to check phone" is enabled in settings/display/lockscreen
+## Add expand/collapse all buttons
 Adds buttons on bottom of notification shade that expands or collapses all the notification items
-### Heads-up notification duration
+## Heads-up notification duration
 Adjust duration of heads up notifications
-## Phone calls
-### Vibrate on outgoing/call disconnect
+## Vibrate on outgoing/call disconnect
 Vibrate phone when your call is answered or the call is disconnected
-## Monitoring options
-### Network Statistic Settings
+## Network Statistic Settings
 ### Collect network statistics
 Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods
-# 7. AOSPMods Settings
+
+# 7. Package Manager
+## Bypass package signature check
+Bypass Android security signature check for apps that do not pass android certification to be installed on device (e.g. some debug apps). This option is only available 5 minutes after it is enabled. After timeout is over, the option will reset itself.
+## Allow app downgrade
+Allow downgrade of app version (installation of older app version over newer one). This option is only available 5 minutes after it is enabled. After timeout is over, the option will reset itself.
+
+# 8. AOSPMods Settings
 ## Language
 Change language of AOSPMods
-## Enable flashlight model
-If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. AOSPMods also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop. 
-# 8. 3-Button Menu
+## Enable flashlight model (_DISCONTINUED_)
+If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. AOSPMods also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop.
+## Enable alternative AOSPMods themed app icon
+Enables AOSPMods icon with Google monet theming.
+
+# 9. 3-Button Menu
 ## App Updates
 Here you can both update the app version and switch between full/xposed and stable/canary versions.
 ### Full vs Xposed
