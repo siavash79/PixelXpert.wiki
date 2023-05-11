@@ -114,7 +114,7 @@ Hide the internet speed meter icon if internet traffic is less than given kBs (s
 ####  Make it colorful
 Select different colors for download and upload speed numbers
 
-##  2. Quick Settings Panel
+##  2. QUICK SETTINGS PANEL
 ###  Apply Light QS Panel when using light theme
 Changes quick settings background to same color that you have in light theme with monet, instead of dark gray background on stock pixel firmware.
 ###  Enable dual tone QS Panel (requires Light QS Panel)
@@ -163,7 +163,7 @@ Enables direct QS pulldown from statusbar (normally it shows QQS + notifications
 ###  Quick pull-down width (requires "Quick QS pull-down from statusbar")
 Select the radius which will enable quick QS pull-down in statusbar (choose 100% to enable quick QS pull-down always)
 ###  Quick pull-down side  (requires "Quick QS pull-down from statusbar")
-From ewhich side the radius is calculated
+From which side the radius is calculated
 ###  Enable network monitor
 Enables internet speed on QS panel (not compatible with phones that have front camera in the middle, like pixel 6/7)
 ###  Network Monitor settings  (requires "Enable network monitor")
@@ -177,7 +177,8 @@ Interval of internet speed meter refresh
 Hide the internet speed meter icon if internet traffic is less than given kBs (select 0 to never hide it)
 ####  Make it colorful
 Select different colors for download and upload speed numbers
-##  3. Theming (requires Full version rather than Xposed version of AOSP)
+
+##  3. THEMING (requires Full version rather than Xposed version of AOSP)
 ###  Enable light-dark themes on power menu
 Changes background of power menu according to device theme (removes red background from Emergency button)
 ###  Enable using custom fonts
@@ -195,7 +196,7 @@ Changes signal icons theme in statusbar
 ###  Dark theme Styles
 Change theme of dark theme (will not survive reboot - for that, use Repainter app instead)
 
-##  4. Lockscreen
+##  4. LOCKSCREEN
 ###  Double-tap to sleep
 Enables DT2S option on lockscreen
 ###  Enable double-tap for lockscreen torch
@@ -232,7 +233,7 @@ Change the carrier text at the top of the screen to custom with explanation text
 ###  Clock area custom text
 Change the text at clock area to a custom one with explanation text.
 
-##  5. Navigation Bar
+##  5. NAVIGATION BAR
 ###  Gesture Navigation
 ####  Configure Back Gesture
 Adjust height of area that is responsive to slide to back gesture (for left and right separately)
@@ -269,7 +270,7 @@ Adjust taskbar height according to default height
 ####  Taskbar corner curve (Required "Force Enabled" taskbar)
 Adjust upper corner curve of taskbar (over the taskbar)
 
-##  6. Miscellaneous
+##  6. MISCELLANEOUS
 ###  Custom themed icons
 If you use a custom themed icon outside AOSPMods, enable this option
 ###  Disable screenshot sound
@@ -314,13 +315,13 @@ Vibrate phone when your call is answered or the call is disconnected
 ####  Collect network statistics
 Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods
 
-##  7. Package Manager
+##  7. PACKAGE MANAGER
 ###  Bypass package signature check
 Bypass Android security signature check for apps that do not pass android certification to be installed on device (e.g. some debug apps). This option is only available 5 minutes after it is enabled. After timeout is over, the option will reset itself.
 ###  Allow app downgrade
 Allow downgrade of app version (installation of older app version over newer one). This option is only available 5 minutes after it is enabled. After timeout is over, the option will reset itself.
 
-##  8. AOSPMods Settings
+##  8. AOSPMods SETTINGS
 ###  Language
 Change language of AOSPMods
 ###  Enable flashlight model (_DISCONTINUED_)
@@ -328,7 +329,7 @@ If you are using a custom ROM that cannot make use of leveled flashlight QS togg
 ###  Enable alternative AOSPMods themed app icon
 Enables AOSPMods icon with Google monet theming.
 
-##  9. 3-Button Menu
+##  9. 3-BUTTON MENU
 ###  App Updates
 Here you can both update the app version and switch between full/xposed and stable/canary versions. More information you can find in ReadMe file of GitHub repo.
 ###  Import/Export
