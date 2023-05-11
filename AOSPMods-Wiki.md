@@ -133,14 +133,15 @@ Applies flashlight level not only for QS toggle but also for other apps
 Changes QR-Scan tile from enabled tile to disabled tile (is not required after February sec patch update firmware, as Google fixed the QS tile icon)
 ## Move tile icons to the top
 Moves icons of QS to top part of QS icon by making possible to squeeze in more text of quick settings.
-## Number of QS rows
-Changes rows of QS in expanded quick settings
-## Number of QS columns
-Changes  columns of QS in both expanded quick settings and quick quick settings.
-## Maximum tiles in Quick QS (max 2 rows)
-Changes  maximum amount of tiles in quick quick settings.
 ## Internet Tile
 Divides stock Internet QS tile to WiFi and Mobile Data icons.
+## Quick settings tile count settings (separate for portrait and landscape orientation)
+### Number of QS rows
+Changes rows of QS in expanded quick settings
+### Number of QS columns
+Changes  columns of QS in both expanded quick settings and quick quick settings.
+### Maximum tiles in Quick QS (max 2 rows)
+Changes  maximum amount of tiles in quick quick settings.
 ## QS Tile label size
 Changes the text size of QS Tile label
 ## QS Tile label summary size
