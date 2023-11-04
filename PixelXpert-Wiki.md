@@ -1,4 +1,4 @@
-Here we will try to explain every bit of the settings in the AOSPMods xposed module.
+Here we will try to explain every bit of the settings in the PixelXpert xposed module.
 
 ## 1. STATUSBAR
 ### Double-tap to sleep
@@ -182,7 +182,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 ### Enable light-dark themes on power menu
 `Changes background of power menu according to device theme (removes red background from Emergency button)`
 ### Enable using custom fonts
-`AOSPMods can change fonts of headers in UI (only system apps and only headers) with this option`
+`PixelXpert can change fonts of headers in UI (only system apps and only headers) with this option`
 #### Force Google Sans font system-wide (Requires "Enable using custom fonts")
 `Changes header fonts to Google Sans`
 #### Headline/Body font (Requires "Enable using custom fonts" and disabled "Force Google Sans font system-wide")
@@ -272,7 +272,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 
 ## 6. MISCELLANEOUS
 ### Custom themed icons
-`If you use a custom themed icon outside AOSPMods, enable this option`
+`If you use a custom themed icon outside PixelXpert, enable this option`
 ### Disable screenshot sound
 `Disables sound when taking screenshots`
 ### Smart actions on clipboard overlay
@@ -313,7 +313,7 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 `Vibrate phone when your call is answered or the call is disconnected`
 ### Network Statistic Settings
 #### Collect network statistics
-`Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on AOSPMods`
+`Enable this if you want to use $Nrx/$Ntx/$Nall in any custom texts on PixelXpert`
 
 ## 7. PACKAGE MANAGER
 ### Bypass package signature check
@@ -321,13 +321,13 @@ Here we will try to explain every bit of the settings in the AOSPMods xposed mod
 ### Allow app downgrade
 `Allow downgrade of app version (installation of older app version over newer one). This option is only available 5 minutes after it is enabled. After timeout is over, the option will reset itself.`
 
-## 8. AOSPMods SETTINGS
+## 8. PixelXpert SETTINGS
 ### Language
-`Change language of AOSPMods`
+`Change language of PixelXpert`
 ### Enable flashlight model (_DISCONTINUED_)
-`If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. AOSPMods also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop.`
-### Enable alternative AOSPMods themed app icon
-`Enables AOSPMods icon with Google monet theming.`
+`If you are using a custom ROM that cannot make use of leveled flashlight QS toggle, disable this option and reboot. PixelXpert also contains a bootloop protector that if your custom ROM bootloops because of this option, for second boot, this toggle will be turned off to rescue phone from bootloop.`
+### Enable alternative PixelXpert themed app icon
+`Enables PixelXpert icon with Google monet theming.`
 
 ## 9. 3-BUTTON MENU
 ### App Updates
